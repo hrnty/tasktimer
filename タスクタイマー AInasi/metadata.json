@@ -1,0 +1,5 @@
+{
+  "name": "タスクタイマー",
+  "description": "A web application to track cumulative work time for tasks and visualize your weekly progress.",
+  "requestFramePermissions": []
+}
